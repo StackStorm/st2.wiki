@@ -2,7 +2,7 @@
 
 This page details information about transforming StackStorm from using Python 2 to Python 3
 
-# StackStorm Code
+# Modernize StackStorm Code
 
 ## Find code to modernize
 
@@ -12,7 +12,7 @@ If you `pip install pigments` you can pipe the output of `modernize` through `py
 
 `python3.5 -m modernize -x libmodernize.fixes.fix_print  st2common/ | pygmentize -l diff`
 
-## Modernize StackStorm Code
+## Modernize the code
 
 Then if you're happy add `-w -n` it will write the changes (without a backup, since we're using git). 
 
