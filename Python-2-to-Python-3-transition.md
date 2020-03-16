@@ -27,4 +27,4 @@ Use these tools to find dependencies that don't support Python 3:
 # TODO List
 * [ ] Unit tests for Python 3 along side Python 2
 * [ ] Python 3 packaging  (how are we going to install Python 3)
-* [ ] Packs (this should probably be its own TODO list)
+* [x] ~Packs (this should probably be its own TODO list)~ - (almost) done
