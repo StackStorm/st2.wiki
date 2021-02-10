@@ -1,3 +1,7 @@
+Built-in StackStorm Packs
+
+* [ ] Add tests (and possibly find and fix a few bugs) in [the `linux` pack](../../tree/master/contrib/linux)
+
 Exchange Packs
 
 * [ ] [Add a traceroute action to stackstorm-networking_utils](https://github.com/StackStorm-Exchange/stackstorm-networking_utils/issues/15)
