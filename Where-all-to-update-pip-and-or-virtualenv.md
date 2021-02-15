@@ -1,3 +1,4 @@
+* [In the `fixed-requirements` of `st2` repository](https://github.com/StackStorm/st2/blob/master/fixed-requirements.txt)
 * [The `PIP_VERSION` make variable in the `Makefile` for st2](https://github.com/StackStorm/st2/blob/master/Makefile)
 * [In the `st2-run-pack-tests` script in the st2 repo](https://github.com/StackStorm/st2/blob/master/st2common/bin/st2-run-pack-tests)
 * [In the `Makefile` for orquesta](https://github.com/StackStorm/orquesta/blob/master/Makefile)
