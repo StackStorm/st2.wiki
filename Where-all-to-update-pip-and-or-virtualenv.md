@@ -3,6 +3,7 @@
 * [In the `st2-run-pack-tests` script in the st2 repo](https://github.com/StackStorm/st2/blob/master/st2common/bin/st2-run-pack-tests)
 * [In the `Makefile` for orquesta](https://github.com/StackStorm/orquesta/blob/master/Makefile)
 * [In the RPM Spec file in the st2-packages repo](https://github.com/StackStorm/st2-packages/blob/master/rpmspec/package_venv.spec)
+* [In the `override_dh_virtualenv` debian packaging rule](https://github.com/StackStorm/st2-packages/blob/master/packages/st2/debian/rules)
 * [In the setup script for the end-to-end tests in the st2cd repo](https://github.com/StackStorm/st2cd/blob/master/actions/set_e2e_tests.sh)
 * [In the `Makefile` for the st2tests repo](https://github.com/StackStorm/st2tests/blob/master/Makefile)
 * [In all of the packagingbuild Dockerfiles](https://github.com/StackStorm/st2packaging-dockerfiles/tree/master/packagingbuild)
