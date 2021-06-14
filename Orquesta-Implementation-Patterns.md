@@ -3,6 +3,7 @@ This page contains a few common implementation patterns for Orquesta workflows.
 # Table Of Contents #
 
 * [Conditional In A Loop](#Conditional-In-A-Loop)
+* [Update A Key In A Dictionary](#Update-A-Key-In-A-Dictionary)
 
 ## Conditional In A Loop ##
 
@@ -191,3 +192,25 @@ tasks:
 
 Keep in mind that the explicit loop version is a lot more code to write, troubleshoot, and maintain. However, it is easier to extend and modify if the control flow logic gets any more complex.
 </details>
+
+## Update A Key In A Dictionary ##
+
+Sometimes we would like to update a single key in a dictionary and publish it to the workflow context. Since we can't update a single key when publishing variables in Orquesta, we need to use YAQL to create a new dictionary, use YAQL's `dict.set()` function to update the key in the new dictionary to the new value, and re-publish the new dictionary to the workflow context under the same variable name.
+
+### Data ###
+
+- `my_dictionary` - a dictionary in the workflow context containing multiple keys, including the `changeme` key
+
+### Orquesta Publishing Syntax ###
+
+```yaml
+tasks:
+  ...
+  task_name:
+    action: ...
+    next :
+      - when: ...
+        publish:
+          - my_dictionary : <% ctx().my_dictionary.set("changeme", "New value") %>
+        do: ...
+```
